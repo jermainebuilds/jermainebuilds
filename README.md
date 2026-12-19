@@ -17,9 +17,6 @@ Currently: Customer Success Manager (High Tech) and MS Business Analytics & AI c
 3. **Infrastructure for the UTD Build** — a personal AI workstation for graduate school: research, inbox, and study agent systems
 4. **Case Studies / Applied AI** — written case studies of applied-AI systems: the problem, the architecture, the outcome
 
-## Build in public
-I build projects live on TikTok and write up the lessons on LinkedIn.
-
 ## Links
 - Portfolio: launching January 15, 2027
-- Email: j.frazier.collins30@gmail.com
+- Email: dal439222@utdallas.edu
