@@ -13,7 +13,7 @@ Currently: Customer Success Manager (High Tech) and MS Business Analytics & AI c
 
 ## Featured projects
 1. **Personal Productivity — Plaud → Zapier → Organized File** — meeting audio automatically captured, processed, and routed into an organized file system
-2. **Anonymized Infrastructure of the Gartner Build** — the architecture behind an enterprise AI agent stack, anonymized: patterns and design only, no client data, no internal systems
+2. **Anonymized Enterprise AI Infrastructure** — the architecture behind an enterprise AI agent stack: patterns and design only, no client data, no internal systems
 3. **Infrastructure for the UTD Build** — a personal AI workstation for graduate school: research, inbox, and study agent systems
 4. **Case Studies / Applied AI** — written case studies of applied-AI systems: the problem, the architecture, the outcome
 
